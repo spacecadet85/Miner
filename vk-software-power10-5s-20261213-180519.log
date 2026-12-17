@@ -1,0 +1,30 @@
+Vulkan device llvmpipe (LLVM 15.0.7, 256 bits)
+Building scalar reference for three rotating ranges before timing
+Starting 5-second replay, expected hit counts: [274, 247, 264]
+Window 1: 12 batches in 1.028508 s, 12.23 MH/s
+  Dispatch 12.36 MH/s, mean us/batch: submit-fence 84843.2, sensors 788.3, other 77.6
+  Sensor us/batch: power 0.6 (0 readings), temperatures 787.7
+  Median samples: clock n/a MHz, busy n/a%, power n/a W, junction max 50.0 C
+Window 2: 16 batches in 0.980870 s, 17.10 MH/s
+  Dispatch 17.34 MH/s, mean us/batch: submit-fence 60471.6, sensors 759.9, other 72.9
+  Sensor us/batch: power 0.6 (0 readings), temperatures 759.3
+  Median samples: clock n/a MHz, busy n/a%, power n/a W, junction max 50.0 C
+Window 3: 17 batches in 1.043186 s, 17.09 MH/s
+  Dispatch 17.34 MH/s, mean us/batch: submit-fence 60462.7, sensors 826.4, other 74.8
+  Sensor us/batch: power 0.6 (0 readings), temperatures 825.8
+  Median samples: clock n/a MHz, busy n/a%, power n/a W, junction max 50.0 C
+Window 4: 16 batches in 0.982821 s, 17.07 MH/s
+  Dispatch 17.34 MH/s, mean us/batch: submit-fence 60481.0, sensors 862.0, other 83.4
+  Sensor us/batch: power 0.6 (0 readings), temperatures 861.4
+  Median samples: clock n/a MHz, busy n/a%, power n/a W, junction max 50.0 C
+Window 5: 16 batches in 0.984812 s, 17.04 MH/s
+  Dispatch 17.31 MH/s, mean us/batch: submit-fence 60566.8, sensors 904.4, other 79.6
+  Sensor us/batch: power 0.6 (0 readings), temperatures 903.8
+  Median samples: clock n/a MHz, busy n/a%, power n/a W, junction max 50.0 C
+Replay: 77 verified batches, 80740352 attempts in 5020196248 ns
+Replay wall rate including checks and monitoring: 16.08 MH/s
+Dispatch MH/s: median 17.35, peak 17.49, aggregate 16.31
+Sampled GPU power1_average peak (W): unavailable
+Throttle status unavailable. 5-second replay only.
+Sampled maxima (C) {'amdgpu_mem': 50.0, 'amdgpu_edge': 48.0, 'amdgpu_junction': 50.0, 'k10temp_Tccd1': 61.25, 'k10temp_Tccd2': 62.0, 'k10temp_Tctl': 60.625}
+PASS: 80740352 replayed candidate decisions verified on llvmpipe (LLVM 15.0.7, 256 bits)

@@ -1,0 +1,19 @@
+Stop amdgpu_mem at 90 C
+Stop amdgpu_edge at 85 C
+Stop amdgpu_junction at 95 C
+Stop k10temp_Tccd1 at 88 C
+Stop k10temp_Tccd2 at 88 C
+Stop k10temp_Tctl at 88 C
+Vulkan device llvmpipe (LLVM 15.0.7, 256 bits)
+Submitting 1 group(s) of 1 invocation(s) starting at nonce 2083236893
+Verified 2083236893 000000000019d6689c085ae165831e934ff763ae46a2a6c172b3f1b60a8ce26f
+Submitting 1 group(s) of 1 invocation(s) starting at nonce 0
+Verified 0 2bc1a7f50ab3c6d73bac757d75c7f35c6ba94de37339115abf4cb4a9983948bf
+Submitting 1 group(s) of 1 invocation(s) starting at nonce 2083236892
+Verified 2083236892 8cdc343dc1ca87b0fae7d09a6537a536fec9784a3c4541b770bfb5881c5d66d9
+Submitting 1 group(s) of 1 invocation(s) starting at nonce 2083236894
+Verified 2083236894 9b227a4a5daa0cbae6874144bc5d7797d0513e320aceadeb3b06304971a41b1c
+Submitting 1 group(s) of 1 invocation(s) starting at nonce 4294967295
+Verified 4294967295 3229b625f91af61e746485bf7ed64dc6a77b1b3439e6e147c0af1ca6ef03e942
+Sampled maxima (C) {'amdgpu_mem': 50.0, 'amdgpu_edge': 47.0, 'amdgpu_junction': 50.0, 'k10temp_Tccd1': 63.5, 'k10temp_Tccd2': 57.75, 'k10temp_Tctl': 63.0}
+PASS: 5/5 hashes verified on llvmpipe (LLVM 15.0.7, 256 bits)

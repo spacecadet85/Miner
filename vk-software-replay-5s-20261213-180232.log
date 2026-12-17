@@ -1,0 +1,25 @@
+Vulkan device llvmpipe (LLVM 15.0.7, 256 bits)
+Building scalar reference for three rotating ranges before timing
+Starting 5-second replay, expected hit counts: [274, 247, 264]
+Window 1: 12 batches in 1.022047 s, 12.31 MH/s
+  Dispatch 12.41 MH/s, mean us/batch: submit-fence 84470.1, sensors 638.4, other 62.1
+  Median samples: clock n/a MHz, busy n/a%, power n/a W, junction max 51.0 C
+Window 2: 17 batches in 1.028953 s, 17.32 MH/s
+  Dispatch 17.52 MH/s, mean us/batch: submit-fence 59859.8, sensors 626.1, other 40.7
+  Median samples: clock n/a MHz, busy n/a%, power n/a W, junction max 51.0 C
+Window 3: 16 batches in 0.976066 s, 17.19 MH/s
+  Dispatch 17.39 MH/s, mean us/batch: submit-fence 60287.2, sensors 684.9, other 32.0
+  Median samples: clock n/a MHz, busy n/a%, power n/a W, junction max 51.0 C
+Window 4: 16 batches in 0.976999 s, 17.17 MH/s
+  Dispatch 17.38 MH/s, mean us/batch: submit-fence 60343.7, sensors 685.7, other 33.0
+  Median samples: clock n/a MHz, busy n/a%, power n/a W, junction max 51.0 C
+Window 5: 17 batches in 1.036088 s, 17.20 MH/s
+  Dispatch 17.39 MH/s, mean us/batch: submit-fence 60296.1, sensors 616.8, other 33.5
+  Median samples: clock n/a MHz, busy n/a%, power n/a W, junction max 51.0 C
+Replay: 78 verified batches, 81788928 attempts in 5040153696 ns
+Replay wall rate including checks and monitoring: 16.23 MH/s
+Dispatch MH/s: median 17.41, peak 17.72, aggregate 16.40
+Sampled GPU power1_average peak (W): unavailable
+Throttle status unavailable. 5-second replay only.
+Sampled maxima (C) {'amdgpu_mem': 50.0, 'amdgpu_edge': 48.0, 'amdgpu_junction': 51.0, 'k10temp_Tccd1': 62.0, 'k10temp_Tccd2': 62.0, 'k10temp_Tctl': 61.0}
+PASS: 81788928 replayed candidate decisions verified on llvmpipe (LLVM 15.0.7, 256 bits)

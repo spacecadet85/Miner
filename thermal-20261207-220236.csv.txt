@@ -1,0 +1,3 @@
+Batch 1 42.877 billion SHA256RNDS2/s, checksum c669a3c2
+Batch 1 45.316 billion SHA256RNDS2/s, checksum c669a3c2
+Batch 1 43.973 billion SHA256RNDS2/s, checksum c669a3c2

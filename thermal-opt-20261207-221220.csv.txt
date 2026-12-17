@@ -1,0 +1,3 @@
+Batch 1 nonce 2083236893 2-way 24 workers 0.5427 s 442.26 MH/s
+Batch 1 nonce 2083236893 2-way 24 workers 0.5665 s 423.66 MH/s
+Batch 1 nonce 2083236893 2-way 24 workers 0.5533 s 433.74 MH/s

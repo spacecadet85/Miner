@@ -1,0 +1,38 @@
+Vulkan device llvmpipe (LLVM 15.0.7, 256 bits)
+Submitting 16384 group(s) of 64 invocation(s) starting at nonce 2082712605
+Verified target 2083236893 000000000019d6689c085ae165831e934ff763ae46a2a6c172b3f1b60a8ce26f
+Verified candidate flags, hits: 274
+Starting nine batches with deferred CPU verification
+Verified candidate flags, hits: 247
+Verified timed batch 1: 59596770 ns
+Verified candidate flags, hits: 264
+Verified timed batch 2: 59508278 ns
+Verified candidate flags, hits: 245
+Verified timed batch 3: 59929921 ns
+Verified candidate flags, hits: 246
+Verified timed batch 4: 59494548 ns
+Verified candidate flags, hits: 263
+Verified timed batch 5: 59985253 ns
+Verified candidate flags, hits: 236
+Verified timed batch 6: 59511808 ns
+Verified candidate flags, hits: 246
+Verified timed batch 7: 59814078 ns
+Verified candidate flags, hits: 255
+Verified timed batch 8: 59900610 ns
+Verified candidate flags, hits: 240
+Verified timed batch 9: 59999953 ns
+Submit to fence, excluding warmup: 9437184 hashes in 537741219 ns
+MH/s: median 17.53, peak 17.62, aggregate 17.55
+Flag bytes copied: 1179648
+Burst power: 3460 ns (0.0%)
+Burst temperatures: 6685335 ns (1.2%)
+Burst buffer prep: 117852 ns (0.0%)
+Burst fence reset: 78962 ns (0.0%)
+Burst flag copies: 746842 ns (0.1%)
+Burst submit to fence: 537741219 ns (98.6%)
+Burst other: 85993 ns (0.0%)
+Burst wall time including monitoring and copies: 545459663 ns, 17.30 MH/s
+Sampled GPU power1_average peak (W): unavailable
+Throttle status unavailable. Short dispatch test only.
+Sampled maxima (C) {'amdgpu_mem': 58.0, 'amdgpu_edge': 56.0, 'amdgpu_junction': 59.0, 'k10temp_Tccd1': 60.0, 'k10temp_Tccd2': 60.75, 'k10temp_Tctl': 57.0}
+PASS: 10485760/10485760 candidate flags verified on llvmpipe (LLVM 15.0.7, 256 bits)

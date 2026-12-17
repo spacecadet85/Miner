@@ -1,0 +1,4 @@
+Batch 1 Placement 0,2,4,6,8,10,12,14,16,18,20,22
+Batch 1 nonce 2083236893 2-way 12 workers 0.8016 s 299.42 MH/s
+Batch 1 nonce 2083236893 2-way 12 workers 0.8007 s 299.73 MH/s
+Batch 1 nonce 2083236893 2-way 12 workers 0.7813 s 307.20 MH/s

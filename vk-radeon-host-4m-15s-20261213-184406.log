@@ -1,0 +1,96 @@
+Stop amdgpu_mem at 90 C
+Stop amdgpu_edge at 85 C
+Stop amdgpu_junction at 95 C
+Stop k10temp_Tccd1 at 88 C
+Stop k10temp_Tccd2 at 88 C
+Stop k10temp_Tctl at 88 C
+Vulkan device AMD Radeon RX 6650 XT (RADV NAVI23)
+4194240 attempts per batch
+Building scalar reference for three rotating ranges before timing
+Starting 15-second replay, expected hit counts: [1004, 1003, 973]
+Progress 1/15: 1120.38 MH/s, junction max 82.0 C
+Progress 2/15: 1087.69 MH/s, junction max 84.0 C
+Progress 3/15: 1066.34 MH/s, junction max 85.0 C
+Progress 4/15: 1068.44 MH/s, junction max 85.0 C
+Progress 5/15: 1075.19 MH/s, junction max 87.0 C
+Progress 6/15: 1080.02 MH/s, junction max 88.0 C
+Progress 7/15: 1073.98 MH/s, junction max 87.0 C
+Progress 8/15: 1079.81 MH/s, junction max 88.0 C
+Progress 9/15: 1068.74 MH/s, junction max 88.0 C
+Progress 10/15: 1072.38 MH/s, junction max 88.0 C
+Progress 11/15: 1058.13 MH/s, junction max 88.0 C
+Progress 12/15: 1067.42 MH/s, junction max 88.0 C
+Progress 13/15: 1071.39 MH/s, junction max 89.0 C
+Progress 14/15: 1100.30 MH/s, junction max 90.0 C
+Progress 15/15: 1082.59 MH/s, junction max 90.0 C
+Window 1: 268 batches in 1.003285 s, 1120.38 MH/s
+  Dispatch 1256.89 MH/s, mean us/batch: submit-fence 3337.0, sensors 311.0, other 95.6
+  Sensor us/batch: power 11.2 (10 readings), temperatures 299.8
+  Median samples: clock 2535.0 MHz, busy 89.5%, power 138.0 W, junction max 82.0 C
+Window 2: 259 batches in 0.998727 s, 1087.69 MH/s
+  Dispatch 1253.86 MH/s, mean us/batch: submit-fence 3345.1, sensors 396.6, other 114.4
+  Sensor us/batch: power 17.2 (10 readings), temperatures 379.4
+  Median samples: clock 2486.5 MHz, busy 89.0%, power 138.0 W, junction max 84.0 C
+Window 3: 254 batches in 0.999062 s, 1066.34 MH/s
+  Dispatch 1246.84 MH/s, mean us/batch: submit-fence 3363.9, sensors 422.9, other 146.6
+  Sensor us/batch: power 19.0 (10 readings), temperatures 403.8
+  Median samples: clock 2475.0 MHz, busy 89.0%, power 135.0 W, junction max 85.0 C
+Window 4: 255 batches in 1.001019 s, 1068.44 MH/s
+  Dispatch 1246.97 MH/s, mean us/batch: submit-fence 3363.5, sensors 416.9, other 145.1
+  Sensor us/batch: power 16.8 (10 readings), temperatures 400.2
+  Median samples: clock 2477.5 MHz, busy 89.0%, power 135.0 W, junction max 85.0 C
+Window 5: 256 batches in 0.998637 s, 1075.19 MH/s
+  Dispatch 1244.31 MH/s, mean us/batch: submit-fence 3370.7, sensors 383.9, other 146.3
+  Sensor us/batch: power 15.0 (10 readings), temperatures 368.9
+  Median samples: clock 2474.0 MHz, busy 87.0%, power 137.0 W, junction max 87.0 C
+Window 6: 258 batches in 1.001940 s, 1080.02 MH/s
+  Dispatch 1250.39 MH/s, mean us/batch: submit-fence 3354.3, sensors 399.2, other 129.9
+  Sensor us/batch: power 17.7 (9 readings), temperatures 381.6
+  Median samples: clock 2533.0 MHz, busy 90.0%, power 137.0 W, junction max 88.0 C
+Window 7: 256 batches in 0.999761 s, 1073.98 MH/s
+  Dispatch 1245.63 MH/s, mean us/batch: submit-fence 3367.2, sensors 384.2, other 153.9
+  Sensor us/batch: power 16.9 (10 readings), temperatures 367.3
+  Median samples: clock 2480.5 MHz, busy 89.0%, power 137.0 W, junction max 87.0 C
+Window 8: 257 batches in 0.998248 s, 1079.81 MH/s
+  Dispatch 1246.31 MH/s, mean us/batch: submit-fence 3365.3, sensors 375.3, other 143.6
+  Sensor us/batch: power 14.5 (10 readings), temperatures 360.8
+  Median samples: clock 2502.5 MHz, busy 89.0%, power 137.0 W, junction max 88.0 C
+Window 9: 255 batches in 1.000741 s, 1068.74 MH/s
+  Dispatch 1242.86 MH/s, mean us/batch: submit-fence 3374.7, sensors 398.0, other 151.8
+  Sensor us/batch: power 14.2 (10 readings), temperatures 383.9
+  Median samples: clock 2494.0 MHz, busy 89.0%, power 136.0 W, junction max 88.0 C
+Window 10: 256 batches in 1.001255 s, 1072.38 MH/s
+  Dispatch 1246.68 MH/s, mean us/batch: submit-fence 3364.3, sensors 401.8, other 145.0
+  Sensor us/batch: power 17.7 (10 readings), temperatures 384.1
+  Median samples: clock 2507.0 MHz, busy 88.0%, power 137.0 W, junction max 88.0 C
+Window 11: 252 batches in 0.998885 s, 1058.13 MH/s
+  Dispatch 1245.64 MH/s, mean us/batch: submit-fence 3367.1, sensors 436.7, other 159.9
+  Sensor us/batch: power 11.6 (10 readings), temperatures 425.1
+  Median samples: clock 2458.5 MHz, busy 88.5%, power 135.0 W, junction max 88.0 C
+Window 12: 255 batches in 1.001981 s, 1067.42 MH/s
+  Dispatch 1242.29 MH/s, mean us/batch: submit-fence 3376.2, sensors 397.0, other 156.2
+  Sensor us/batch: power 12.4 (9 readings), temperatures 384.6
+  Median samples: clock 2464.5 MHz, busy 87.5%, power 136.0 W, junction max 88.0 C
+Window 13: 255 batches in 0.998266 s, 1071.39 MH/s
+  Dispatch 1248.97 MH/s, mean us/batch: submit-fence 3358.1, sensors 415.8, other 140.9
+  Sensor us/batch: power 14.1 (10 readings), temperatures 401.7
+  Median samples: clock 2488.0 MHz, busy 87.5%, power 137.0 W, junction max 89.0 C
+Window 14: 262 batches in 0.998723 s, 1100.30 MH/s
+  Dispatch 1259.54 MH/s, mean us/batch: submit-fence 3330.0, sensors 384.6, other 97.3
+  Sensor us/batch: power 13.7 (10 readings), temperatures 370.9
+  Median samples: clock 2565.0 MHz, busy 89.5%, power 139.5 W, junction max 90.0 C
+Window 15: 258 batches in 0.999561 s, 1082.59 MH/s
+  Dispatch 1247.05 MH/s, mean us/batch: submit-fence 3363.3, sensors 384.6, other 126.3
+  Sensor us/batch: power 12.1 (10 readings), temperatures 372.5
+  Median samples: clock 2487.0 MHz, busy 87.0%, power 137.0 W, junction max 90.0 C
+Replay: 3856 verified batches, 16172989440 attempts in 15000089800 ns
+Replay wall rate including checks and monitoring: 1078.19 MH/s
+Wall windows MH/s: min 1058.13, median 1073.98, peak 1120.38
+Windows at or above 1 GH/s: 15/15
+First 5 windows: 1083.63 MH/s
+Last 5 windows: 1075.96 MH/s
+Dispatch MH/s: median 1249.05, peak 1320.84, aggregate 1248.32
+Sampled GPU power1_average peak (W): 142.0
+Throttle status unavailable. 15-second replay only.
+Sampled maxima (C) {'amdgpu_mem': 54.0, 'amdgpu_edge': 60.0, 'amdgpu_junction': 90.0, 'k10temp_Tccd1': 46.75, 'k10temp_Tccd2': 60.0, 'k10temp_Tctl': 60.0}
+PASS: 16172989440 replayed candidate decisions verified on AMD Radeon RX 6650 XT (RADV NAVI23)

@@ -1,0 +1,64 @@
+Checking thermal sensors
+Stop amdgpu_mem at 90 C
+Stop amdgpu_edge at 85 C
+Stop amdgpu_junction at 95 C
+Stop k10temp_Tccd1 at 88 C
+Stop k10temp_Tccd2 at 88 C
+Stop k10temp_Tctl at 88 C
+Vulkan device AMD Radeon RX 6650 XT (RADV NAVI23)
+4194240 attempts per batch
+Building scalar reference for three rotating ranges before timing
+Checking CPU nonces 0..3014655 and both SHA-NI lanes
+Combined test: 23 CPU workers plus Vulkan, five seconds
+Starting 5-second replay, expected hit counts: [1004, 1003, 973]
+Junction before replay: 54.0 C
+Pacing target 1020 MH/s including pauses and verification
+Progress 1/5: 892.99 MH/s, junction max 77.0 C
+Progress 2/5: 869.56 MH/s, junction max 78.0 C
+Progress 3/5: 919.93 MH/s, junction max 80.0 C
+Progress 4/5: 860.95 MH/s, junction max 78.0 C
+Progress 5/5: 877.19 MH/s, junction max 82.0 C
+Window 1: 213 batches in 1.000429 s, 892.99 MH/s
+  Dispatch 1124.41 MH/s, mean us/batch: submit-fence 3730.2, sensors 308.3, other 658.4
+  Sensor us/batch: power 17.4 (10 readings), temperatures 290.9
+  Median samples: clock 2091.5 MHz, busy 78.0%, power 101.5 W, junction max 77.0 C
+Window 2: 208 batches in 1.003274 s, 869.56 MH/s
+  Dispatch 1101.69 MH/s, mean us/batch: submit-fence 3807.1, sensors 436.5, other 579.8
+  Sensor us/batch: power 18.8 (10 readings), temperatures 417.7
+  Median samples: clock 2070.5 MHz, busy 78.0%, power 100.0 W, junction max 78.0 C
+Window 3: 219 batches in 0.998484 s, 919.93 MH/s
+  Dispatch 1161.11 MH/s, mean us/batch: submit-fence 3612.3, sensors 332.9, other 614.1
+  Sensor us/batch: power 10.1 (10 readings), temperatures 322.8
+  Median samples: clock 2108.5 MHz, busy 80.0%, power 107.0 W, junction max 80.0 C
+Window 4: 205 batches in 0.998689 s, 860.95 MH/s
+  Dispatch 1077.03 MH/s, mean us/batch: submit-fence 3894.3, sensors 432.3, other 545.1
+  Sensor us/batch: power 19.6 (10 readings), temperatures 412.6
+  Median samples: clock 2287.0 MHz, busy 86.0%, power 97.5 W, junction max 78.0 C
+Window 5: 209 batches in 0.999320 s, 877.19 MH/s
+  Dispatch 1124.04 MH/s, mean us/batch: submit-fence 3731.4, sensors 413.1, other 636.9
+  Sensor us/batch: power 8.4 (9 readings), temperatures 404.7
+  Median samples: clock 2158.5 MHz, busy 76.5%, power 96.0 W, junction max 82.0 C
+SHA-NI completed per worker: [103809024, 102629376, 102891520, 102236160, 102629376, 102367232, 101974016, 120586240, 102105088, 113639424, 99352576, 100139008, 101711872, 106561536, 106168320, 102498304, 101449728, 99483648, 128188416, 102629376, 103677952, 99745792, 101580800]
+Shared timer 5000195067 ns: SHA-NI 481.59 MH/s, Radeon 884.11 MH/s
+Combined: 6828783744 completed attempts, 1365.70 MH/s
+Combined window 1: 1379.84 MH/s
+Combined window 2: 1352.29 MH/s
+Combined window 3: 1400.12 MH/s
+Combined window 4: 1340.78 MH/s
+Combined window 5: 1355.54 MH/s
+CPU package and whole-system power unavailable.
+Following replay and dispatch figures cover Vulkan only.
+Replay: 1054 verified batches, 4420728960 attempts in 5000195067 ns
+Replay wall rate including checks and monitoring: 884.11 MH/s
+Pacing: 715 pauses, 490.73 ms total
+Pacing requested 260.21 ms, excess elapsed 230.51 ms
+Mean sampled GPU power 99.24 W (49 samples), estimated 112.25 J/GH
+Wall windows MH/s: min 860.95, median 877.19, peak 919.93
+Windows at or above 1 GH/s: 0/5
+First 5 windows: 884.11 MH/s
+Last 5 windows: 884.11 MH/s
+Dispatch MH/s: median 1224.66, peak 1319.93, aggregate 1117.57
+Sampled GPU power1_average peak (W): 120.0
+Throttle status unavailable. 5-second replay only.
+Sampled maxima (C) {'amdgpu_mem': 54.0, 'amdgpu_edge': 57.0, 'amdgpu_junction': 82.0, 'k10temp_Tccd1': 80.75, 'k10temp_Tccd2': 77.75, 'k10temp_Tctl': 79.25}
+PASS: 2408054784 SHA-NI and 4420728960 Vulkan attempts on disjoint replay ranges

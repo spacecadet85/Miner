@@ -1,0 +1,62 @@
+Checking thermal sensors
+Stop amdgpu_mem at 90 C
+Stop amdgpu_edge at 85 C
+Stop amdgpu_junction at 95 C
+Stop k10temp_Tccd1 at 88 C
+Stop k10temp_Tccd2 at 88 C
+Stop k10temp_Tctl at 88 C
+Vulkan device llvmpipe (LLVM 15.0.7, 256 bits)
+4194240 attempts per batch
+Building scalar reference for three rotating ranges before timing
+Checking CPU nonces 0..524287 and both SHA-NI lanes
+Combined test: four CPU workers plus Vulkan, five seconds
+Starting 5-second replay, expected hit counts: [1004, 1003, 973]
+Junction before replay: 55.0 C
+Pacing target 1020 MH/s including pauses and verification
+Progress 1/5: 11.53 MH/s, junction max 55.0 C
+Progress 2/5: 16.39 MH/s, junction max 55.0 C
+Progress 3/5: 16.26 MH/s, junction max 55.0 C
+Progress 4/5: 15.63 MH/s, junction max 55.0 C
+Progress 5/5: 16.29 MH/s, junction max 55.0 C
+Window 1: 3 batches in 1.091351 s, 11.53 MH/s
+  Dispatch 11.55 MH/s, mean us/batch: submit-fence 363284.1, sensors 369.6, other 129.7
+  Sensor us/batch: power 0.4 (0 readings), temperatures 369.3
+  Median samples: clock n/a MHz, busy n/a%, power n/a W, junction max 55.0 C
+Window 2: 4 batches in 1.023842 s, 16.39 MH/s
+  Dispatch 16.43 MH/s, mean us/batch: submit-fence 255348.6, sensors 503.9, other 108.0
+  Sensor us/batch: power 0.4 (0 readings), temperatures 503.6
+  Median samples: clock n/a MHz, busy n/a%, power n/a W, junction max 55.0 C
+Window 3: 4 batches in 1.031880 s, 16.26 MH/s
+  Dispatch 16.29 MH/s, mean us/batch: submit-fence 257518.7, sensors 330.5, other 120.8
+  Sensor us/batch: power 0.4 (0 readings), temperatures 330.1
+  Median samples: clock n/a MHz, busy n/a%, power n/a W, junction max 55.0 C
+Window 4: 4 batches in 1.073130 s, 15.63 MH/s
+  Dispatch 15.67 MH/s, mean us/batch: submit-fence 267636.6, sensors 510.8, other 135.2
+  Sensor us/batch: power 0.4 (0 readings), temperatures 510.4
+  Median samples: clock n/a MHz, busy n/a%, power n/a W, junction max 55.0 C
+Window 5: 4 batches in 1.030139 s, 16.29 MH/s
+  Dispatch 16.31 MH/s, mean us/batch: submit-fence 257198.8, sensors 202.2, other 133.7
+  Sensor us/batch: power 0.4 (0 readings), temperatures 201.8
+  Median samples: clock n/a MHz, busy n/a%, power n/a W, junction max 55.0 C
+SHA-NI completed per worker: [190971904, 190709760, 191234048, 190709760]
+Shared timer 5250341020 ns: SHA-NI 145.44 MH/s, software Vulkan (CPU only) 15.18 MH/s
+Combined: 843316032 completed attempts, 160.62 MH/s
+Combined window 1: 156.61 MH/s
+Combined window 2: 162.20 MH/s
+Combined window 3: 162.08 MH/s
+Combined window 4: 160.37 MH/s
+Combined window 5: 162.10 MH/s
+CPU package and whole-system power unavailable.
+Following replay and dispatch figures cover Vulkan only.
+Replay: 19 verified batches, 79690560 attempts in 5250341020 ns
+Replay wall rate including checks and monitoring: 15.18 MH/s
+Pacing: 0 pauses, 0.00 ms total
+Wall windows MH/s: min 11.53, median 16.26, peak 16.39
+Windows at or above 1 GH/s: 0/5
+First 5 windows: 15.18 MH/s
+Last 5 windows: 15.18 MH/s
+Dispatch MH/s: median 16.34, peak 16.57, aggregate 15.21
+Sampled GPU power1_average peak (W): unavailable
+Throttle status unavailable. 5-second replay only.
+Sampled maxima (C) {'amdgpu_mem': 54.0, 'amdgpu_edge': 52.0, 'amdgpu_junction': 55.0, 'k10temp_Tccd1': 67.0, 'k10temp_Tccd2': 67.0, 'k10temp_Tctl': 67.0}
+PASS: 763625472 SHA-NI and 79690560 Vulkan attempts on disjoint replay ranges

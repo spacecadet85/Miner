@@ -1,0 +1,12 @@
+Batch 1 nonce 2083236893 paired 24 workers 0.5709 s 420.41 MH/s
+Batch 1 nonce 2083236893 paired 24 workers 0.5624 s 426.72 MH/s
+Batch 1 nonce 2083236893 paired 24 workers 0.5705 s 420.72 MH/s
+Batch 2 nonce 2083236893 paired 24 workers 0.5423 s 442.55 MH/s
+Batch 2 nonce 2083236893 paired 24 workers 0.5819 s 412.47 MH/s
+Batch 2 nonce 2083236893 paired 24 workers 0.5620 s 427.03 MH/s
+Batch 3 nonce 2083236893 paired 24 workers 0.5638 s 425.66 MH/s
+Batch 3 nonce 2083236893 paired 24 workers 0.5868 s 408.99 MH/s
+Batch 3 nonce 2083236893 paired 24 workers 0.5599 s 428.66 MH/s
+Batch 4 nonce 2083236893 paired 24 workers 0.5628 s 426.44 MH/s
+Batch 4 nonce 2083236893 paired 24 workers 0.5695 s 421.42 MH/s
+Batch 4 nonce 2083236893 paired 24 workers 0.5648 s 424.96 MH/s

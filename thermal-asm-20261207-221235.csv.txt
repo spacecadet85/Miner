@@ -1,0 +1,3 @@
+Batch 1 nonce 2083236893 assembly 24 workers 0.5497 s 436.60 MH/s
+Batch 1 nonce 2083236893 assembly 24 workers 0.5502 s 436.24 MH/s
+Batch 1 nonce 2083236893 assembly 24 workers 0.5530 s 434.01 MH/s

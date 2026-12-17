@@ -1,0 +1,37 @@
+Vulkan device AMD Radeon RX 6650 XT (RADV NAVI23)
+Submitting 1024 group(s) of 64 invocation(s) starting at nonce 2083204125
+Verified target 2083236893 000000000019d6689c085ae165831e934ff763ae46a2a6c172b3f1b60a8ce26f
+Verified candidate flags, hits: 18
+Submitting 1024 group(s) of 64 invocation(s) starting at nonce 2083269661
+Verified candidate flags, hits: 11
+Verified timed batch 1: 282035 ns
+Submitting 1024 group(s) of 64 invocation(s) starting at nonce 2083335197
+Verified candidate flags, hits: 10
+Verified timed batch 2: 376557 ns
+Submitting 1024 group(s) of 64 invocation(s) starting at nonce 2083400733
+Verified candidate flags, hits: 21
+Verified timed batch 3: 355756 ns
+Submitting 1024 group(s) of 64 invocation(s) starting at nonce 2083466269
+Verified candidate flags, hits: 13
+Verified timed batch 4: 379037 ns
+Submitting 1024 group(s) of 64 invocation(s) starting at nonce 2083531805
+Verified candidate flags, hits: 20
+Verified timed batch 5: 359326 ns
+Submitting 1024 group(s) of 64 invocation(s) starting at nonce 2083597341
+Verified candidate flags, hits: 17
+Verified timed batch 6: 357927 ns
+Submitting 1024 group(s) of 64 invocation(s) starting at nonce 2083662877
+Verified candidate flags, hits: 24
+Verified timed batch 7: 355726 ns
+Submitting 1024 group(s) of 64 invocation(s) starting at nonce 2083728413
+Verified candidate flags, hits: 11
+Verified timed batch 8: 357257 ns
+Submitting 1024 group(s) of 64 invocation(s) starting at nonce 2083793949
+Verified candidate flags, hits: 10
+Verified timed batch 9: 383937 ns
+Submit to fence, excluding warmup: 589824 hashes in 3207558 ns
+MH/s: median 183.10, peak 232.37, aggregate 183.89
+Sampled GPU power1_average peak (W): 22.0
+Throttle status unavailable. Short dispatch test only.
+Sampled maxima (C) {'amdgpu_mem': 56.0, 'amdgpu_edge': 55.0, 'amdgpu_junction': 58.0, 'k10temp_Tccd1': 59.5, 'k10temp_Tccd2': 40.0, 'k10temp_Tctl': 48.25}
+PASS: 655360/655360 candidate flags verified on AMD Radeon RX 6650 XT (RADV NAVI23)

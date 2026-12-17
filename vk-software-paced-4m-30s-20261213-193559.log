@@ -1,0 +1,174 @@
+Stop amdgpu_mem at 90 C
+Stop amdgpu_edge at 85 C
+Stop amdgpu_junction at 95 C
+Stop k10temp_Tccd1 at 88 C
+Stop k10temp_Tccd2 at 88 C
+Stop k10temp_Tctl at 88 C
+Vulkan device llvmpipe (LLVM 15.0.7, 256 bits)
+4194240 attempts per batch
+Building scalar reference for three rotating ranges before timing
+Starting 30-second replay, expected hit counts: [1004, 1003, 973]
+Junction before replay: 51.0 C
+Pacing target 1020 MH/s including pauses and verification
+Progress 1/30: 12.44 MH/s, junction max 51.0 C
+Progress 2/30: 17.19 MH/s, junction max 51.0 C
+Progress 3/30: 17.28 MH/s, junction max 51.0 C
+Progress 4/30: 16.78 MH/s, junction max 51.0 C
+Progress 5/30: 16.64 MH/s, junction max 51.0 C
+Progress 6/30: 16.65 MH/s, junction max 51.0 C
+Progress 7/30: 16.34 MH/s, junction max 52.0 C
+Progress 8/30: 16.57 MH/s, junction max 52.0 C
+Progress 9/30: 16.64 MH/s, junction max 52.0 C
+Progress 10/30: 16.73 MH/s, junction max 52.0 C
+Progress 11/30: 16.72 MH/s, junction max 51.0 C
+Progress 12/30: 16.74 MH/s, junction max 52.0 C
+Progress 13/30: 16.65 MH/s, junction max 51.0 C
+Progress 14/30: 16.54 MH/s, junction max 52.0 C
+Progress 15/30: 16.48 MH/s, junction max 52.0 C
+Progress 16/30: 17.33 MH/s, junction max 51.0 C
+Progress 17/30: 17.48 MH/s, junction max 51.0 C
+Progress 18/30: 16.88 MH/s, junction max 52.0 C
+Progress 19/30: 16.64 MH/s, junction max 52.0 C
+Progress 20/30: 16.66 MH/s, junction max 51.0 C
+Progress 21/30: 16.55 MH/s, junction max 52.0 C
+Progress 22/30: 16.56 MH/s, junction max 51.0 C
+Progress 23/30: 16.77 MH/s, junction max 52.0 C
+Progress 24/30: 16.90 MH/s, junction max 51.0 C
+Progress 25/30: 16.79 MH/s, junction max 52.0 C
+Progress 26/30: 16.79 MH/s, junction max 51.0 C
+Progress 27/30: 16.78 MH/s, junction max 52.0 C
+Progress 28/30: 16.82 MH/s, junction max 51.0 C
+Progress 29/30: 16.82 MH/s, junction max 52.0 C
+Progress 30/30: 16.78 MH/s, junction max 52.0 C
+Window 1: 3 batches in 1.011557 s, 12.44 MH/s
+  Dispatch 12.46 MH/s, mean us/batch: submit-fence 336613.5, sensors 397.3, other 175.0
+  Sensor us/batch: power 0.6 (0 readings), temperatures 396.7
+  Median samples: clock n/a MHz, busy n/a%, power n/a W, junction max 51.0 C
+Window 2: 5 batches in 1.219665 s, 17.19 MH/s
+  Dispatch 17.24 MH/s, mean us/batch: submit-fence 243300.8, sensors 431.5, other 200.6
+  Sensor us/batch: power 0.7 (0 readings), temperatures 430.8
+  Median samples: clock n/a MHz, busy n/a%, power n/a W, junction max 51.0 C
+Window 3: 4 batches in 0.971087 s, 17.28 MH/s
+  Dispatch 17.34 MH/s, mean us/batch: submit-fence 241896.9, sensors 669.6, other 205.4
+  Sensor us/batch: power 0.7 (0 readings), temperatures 668.9
+  Median samples: clock n/a MHz, busy n/a%, power n/a W, junction max 51.0 C
+Window 4: 4 batches in 0.999974 s, 16.78 MH/s
+  Dispatch 16.82 MH/s, mean us/batch: submit-fence 249308.8, sensors 504.6, other 180.2
+  Sensor us/batch: power 0.6 (0 readings), temperatures 504.0
+  Median samples: clock n/a MHz, busy n/a%, power n/a W, junction max 51.0 C
+Window 5: 4 batches in 1.008407 s, 16.64 MH/s
+  Dispatch 16.66 MH/s, mean us/batch: submit-fence 251685.6, sensors 244.6, other 171.4
+  Sensor us/batch: power 0.5 (0 readings), temperatures 244.1
+  Median samples: clock n/a MHz, busy n/a%, power n/a W, junction max 51.0 C
+Window 6: 4 batches in 1.007753 s, 16.65 MH/s
+  Dispatch 16.68 MH/s, mean us/batch: submit-fence 251487.8, sensors 295.0, other 155.5
+  Sensor us/batch: power 0.5 (0 readings), temperatures 294.5
+  Median samples: clock n/a MHz, busy n/a%, power n/a W, junction max 51.0 C
+Window 7: 4 batches in 1.027052 s, 16.34 MH/s
+  Dispatch 16.38 MH/s, mean us/batch: submit-fence 256014.0, sensors 581.2, other 167.9
+  Sensor us/batch: power 0.5 (0 readings), temperatures 580.7
+  Median samples: clock n/a MHz, busy n/a%, power n/a W, junction max 52.0 C
+Window 8: 3 batches in 0.759201 s, 16.57 MH/s
+  Dispatch 16.60 MH/s, mean us/batch: submit-fence 252710.7, sensors 217.3, other 139.1
+  Sensor us/batch: power 0.4 (0 readings), temperatures 216.8
+  Median samples: clock n/a MHz, busy n/a%, power n/a W, junction max 52.0 C
+Window 9: 4 batches in 1.008001 s, 16.64 MH/s
+  Dispatch 16.68 MH/s, mean us/batch: submit-fence 251390.8, sensors 456.0, other 153.4
+  Sensor us/batch: power 0.5 (0 readings), temperatures 455.5
+  Median samples: clock n/a MHz, busy n/a%, power n/a W, junction max 52.0 C
+Window 10: 4 batches in 1.002900 s, 16.73 MH/s
+  Dispatch 16.76 MH/s, mean us/batch: submit-fence 250200.6, sensors 378.0, other 146.3
+  Sensor us/batch: power 0.5 (0 readings), temperatures 377.5
+  Median samples: clock n/a MHz, busy n/a%, power n/a W, junction max 52.0 C
+Window 11: 4 batches in 1.003286 s, 16.72 MH/s
+  Dispatch 16.75 MH/s, mean us/batch: submit-fence 250375.4, sensors 319.3, other 126.9
+  Sensor us/batch: power 0.4 (0 readings), temperatures 318.9
+  Median samples: clock n/a MHz, busy n/a%, power n/a W, junction max 51.0 C
+Window 12: 4 batches in 1.002089 s, 16.74 MH/s
+  Dispatch 16.76 MH/s, mean us/batch: submit-fence 250225.7, sensors 173.4, other 123.2
+  Sensor us/batch: power 0.4 (0 readings), temperatures 173.0
+  Median samples: clock n/a MHz, busy n/a%, power n/a W, junction max 52.0 C
+Window 13: 4 batches in 1.007793 s, 16.65 MH/s
+  Dispatch 16.68 MH/s, mean us/batch: submit-fence 251399.8, sensors 380.5, other 168.0
+  Sensor us/batch: power 0.5 (0 readings), temperatures 380.0
+  Median samples: clock n/a MHz, busy n/a%, power n/a W, junction max 51.0 C
+Window 14: 4 batches in 1.014096 s, 16.54 MH/s
+  Dispatch 16.58 MH/s, mean us/batch: submit-fence 253004.6, sensors 322.8, other 196.6
+  Sensor us/batch: power 0.7 (0 readings), temperatures 322.1
+  Median samples: clock n/a MHz, busy n/a%, power n/a W, junction max 52.0 C
+Window 15: 4 batches in 1.017963 s, 16.48 MH/s
+  Dispatch 16.52 MH/s, mean us/batch: submit-fence 253947.7, sensors 352.8, other 190.2
+  Sensor us/batch: power 0.6 (0 readings), temperatures 352.3
+  Median samples: clock n/a MHz, busy n/a%, power n/a W, junction max 52.0 C
+Window 16: 4 batches in 0.968070 s, 17.33 MH/s
+  Dispatch 17.38 MH/s, mean us/batch: submit-fence 241347.6, sensors 466.1, other 203.9
+  Sensor us/batch: power 0.7 (0 readings), temperatures 465.4
+  Median samples: clock n/a MHz, busy n/a%, power n/a W, junction max 51.0 C
+Window 17: 5 batches in 1.200033 s, 17.48 MH/s
+  Dispatch 17.53 MH/s, mean us/batch: submit-fence 239314.5, sensors 492.2, other 199.8
+  Sensor us/batch: power 0.7 (0 readings), temperatures 491.5
+  Median samples: clock n/a MHz, busy n/a%, power n/a W, junction max 51.0 C
+Window 18: 4 batches in 0.993987 s, 16.88 MH/s
+  Dispatch 16.92 MH/s, mean us/batch: submit-fence 247946.1, sensors 379.6, other 171.2
+  Sensor us/batch: power 0.7 (0 readings), temperatures 378.9
+  Median samples: clock n/a MHz, busy n/a%, power n/a W, junction max 52.0 C
+Window 19: 4 batches in 1.008033 s, 16.64 MH/s
+  Dispatch 16.69 MH/s, mean us/batch: submit-fence 251355.6, sensors 484.6, other 168.1
+  Sensor us/batch: power 0.5 (0 readings), temperatures 484.0
+  Median samples: clock n/a MHz, busy n/a%, power n/a W, junction max 52.0 C
+Window 20: 4 batches in 1.007086 s, 16.66 MH/s
+  Dispatch 16.70 MH/s, mean us/batch: submit-fence 251157.9, sensors 439.7, other 173.9
+  Sensor us/batch: power 0.6 (0 readings), temperatures 439.2
+  Median samples: clock n/a MHz, busy n/a%, power n/a W, junction max 51.0 C
+Window 21: 4 batches in 1.013431 s, 16.55 MH/s
+  Dispatch 16.59 MH/s, mean us/batch: submit-fence 252754.6, sensors 432.1, other 171.1
+  Sensor us/batch: power 0.5 (0 readings), temperatures 431.6
+  Median samples: clock n/a MHz, busy n/a%, power n/a W, junction max 52.0 C
+Window 22: 3 batches in 0.759750 s, 16.56 MH/s
+  Dispatch 16.59 MH/s, mean us/batch: submit-fence 252855.1, sensors 241.2, other 153.8
+  Sensor us/batch: power 0.4 (0 readings), temperatures 240.8
+  Median samples: clock n/a MHz, busy n/a%, power n/a W, junction max 51.0 C
+Window 23: 4 batches in 1.000148 s, 16.77 MH/s
+  Dispatch 16.81 MH/s, mean us/batch: submit-fence 249484.3, sensors 386.3, other 166.4
+  Sensor us/batch: power 0.4 (0 readings), temperatures 385.9
+  Median samples: clock n/a MHz, busy n/a%, power n/a W, junction max 52.0 C
+Window 24: 4 batches in 0.992790 s, 16.90 MH/s
+  Dispatch 16.93 MH/s, mean us/batch: submit-fence 247726.9, sensors 315.1, other 155.5
+  Sensor us/batch: power 0.5 (0 readings), temperatures 314.7
+  Median samples: clock n/a MHz, busy n/a%, power n/a W, junction max 51.0 C
+Window 25: 4 batches in 0.999013 s, 16.79 MH/s
+  Dispatch 16.83 MH/s, mean us/batch: submit-fence 249206.5, sensors 442.5, other 104.3
+  Sensor us/batch: power 0.3 (0 readings), temperatures 442.2
+  Median samples: clock n/a MHz, busy n/a%, power n/a W, junction max 52.0 C
+Window 26: 4 batches in 0.999336 s, 16.79 MH/s
+  Dispatch 16.82 MH/s, mean us/batch: submit-fence 249299.2, sensors 395.1, other 139.6
+  Sensor us/batch: power 0.4 (0 readings), temperatures 394.7
+  Median samples: clock n/a MHz, busy n/a%, power n/a W, junction max 51.0 C
+Window 27: 4 batches in 1.000090 s, 16.78 MH/s
+  Dispatch 16.81 MH/s, mean us/batch: submit-fence 249531.3, sensors 320.8, other 170.3
+  Sensor us/batch: power 0.5 (0 readings), temperatures 320.3
+  Median samples: clock n/a MHz, busy n/a%, power n/a W, junction max 52.0 C
+Window 28: 4 batches in 0.997668 s, 16.82 MH/s
+  Dispatch 16.85 MH/s, mean us/batch: submit-fence 248965.0, sensors 350.1, other 101.9
+  Sensor us/batch: power 0.4 (0 readings), temperatures 349.7
+  Median samples: clock n/a MHz, busy n/a%, power n/a W, junction max 51.0 C
+Window 29: 5 batches in 1.247130 s, 16.82 MH/s
+  Dispatch 16.85 MH/s, mean us/batch: submit-fence 248958.7, sensors 354.0, other 113.4
+  Sensor us/batch: power 0.4 (0 readings), temperatures 353.6
+  Median samples: clock n/a MHz, busy n/a%, power n/a W, junction max 52.0 C
+Window 30: 4 batches in 1.000037 s, 16.78 MH/s
+  Dispatch 16.82 MH/s, mean us/batch: submit-fence 249419.2, sensors 483.0, other 107.0
+  Sensor us/batch: power 0.3 (0 readings), temperatures 482.7
+  Median samples: clock n/a MHz, busy n/a%, power n/a W, junction max 52.0 C
+Replay: 120 verified batches, 503308800 attempts in 30247427849 ns
+Replay wall rate including checks and monitoring: 16.64 MH/s
+Pacing: 0 pauses, 0.00 ms total
+Wall windows MH/s: min 12.44, median 16.74, peak 17.48
+Windows at or above 1 GH/s: 0/30
+First 5 windows: 16.10 MH/s
+Last 5 windows: 16.80 MH/s
+Dispatch MH/s: median 16.77, peak 17.59, aggregate 16.68
+Sampled GPU power1_average peak (W): unavailable
+Throttle status unavailable. 30-second replay only.
+Sampled maxima (C) {'amdgpu_mem': 50.0, 'amdgpu_edge': 49.0, 'amdgpu_junction': 52.0, 'k10temp_Tccd1': 65.25, 'k10temp_Tccd2': 67.5, 'k10temp_Tctl': 66.5}
+PASS: 503308800 replayed candidate decisions verified on llvmpipe (LLVM 15.0.7, 256 bits)

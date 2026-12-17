@@ -1,0 +1,25 @@
+24 workers, automatic scheduling, 88 C stop. Logs in /media/keith/Storage Drive/Miner/cpu-sustained-20261216-210014
+v2/early SHA256 ea841537648c2ed494d0c3e9d9b3ee3db0e74b3fc191ecf6d5bddd2782cebdbb
+1/20 cumulative 470.39 MH/s, hottest so far 65.0 C
+2/20 cumulative 466.55 MH/s, hottest so far 65.75 C
+3/20 cumulative 470.45 MH/s, hottest so far 68.25 C
+4/20 cumulative 470.53 MH/s, hottest so far 70.75 C
+5/20 cumulative 468.96 MH/s, hottest so far 71.5 C
+6/20 cumulative 469.65 MH/s, hottest so far 71.5 C
+7/20 cumulative 469.75 MH/s, hottest so far 71.5 C
+8/20 cumulative 469.60 MH/s, hottest so far 72.5 C
+9/20 cumulative 470.06 MH/s, hottest so far 72.5 C
+10/20 cumulative 469.75 MH/s, hottest so far 72.5 C
+11/20 cumulative 470.14 MH/s, hottest so far 72.5 C
+12/20 cumulative 470.29 MH/s, hottest so far 73.5 C
+13/20 cumulative 469.69 MH/s, hottest so far 73.5 C
+14/20 cumulative 469.87 MH/s, hottest so far 74.0 C
+15/20 cumulative 470.19 MH/s, hottest so far 74.0 C
+16/20 cumulative 469.88 MH/s, hottest so far 75.5 C
+17/20 cumulative 469.73 MH/s, hottest so far 76.25 C
+18/20 cumulative 469.60 MH/s, hottest so far 78.25 C
+19/20 cumulative 469.74 MH/s, hottest so far 78.25 C
+20/20 cumulative 469.47 MH/s, hottest so far 78.25 C
+PASS 14400000000 repeated attempts in 30672975841 ns, sustained wall 469.47 MH/s
+Scan median 471.83, peak 489.13 MH/s, 0/60 above 500 MH/s
+Peak C {'Tccd2': 75.25, 'Tctl': 70.625, 'Tccd1': 78.25}. Package power and throttle status unavailable.

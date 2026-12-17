@@ -1,0 +1,22 @@
+Storage Drive recovery in Windows
+
+Ubuntu previously flagged the 1.4 TB NTFS volume named Storage Drive as dirty.
+It is accessible again. This note is for reference if the issue returns.
+Keep a copy on your Windows desktop in case Storage Drive becomes inaccessible.
+
+1. Open File Explorer > This PC. Confirm the drive letter by label and size.
+   Cancel any prompt to format the drive.
+2. Back up important files to another physical drive before repair.
+   If irreplaceable files are inaccessible, seek recovery help before repair.
+3. If repair is needed, open Command Prompt as administrator.
+   Replace X with the confirmed Storage Drive letter, then run
+
+   chkdsk X: /f
+
+4. Let it finish and save the report. Stop if errors remain unresolved.
+5. Save your work, close all apps and fully shut down Windows with
+
+   shutdown /s /t 0
+
+6. Boot Ubuntu and check Storage Drive in Files. Do not force-mount it.
+   Avoid the Clover GPU benchmark. It previously coincided with a GPU reset.

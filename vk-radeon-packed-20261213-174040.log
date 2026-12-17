@@ -1,0 +1,38 @@
+Vulkan device AMD Radeon RX 6650 XT (RADV NAVI23)
+Submitting 1024 group(s) of 64 invocation(s) starting at nonce 2083204125
+Verified target 2083236893 000000000019d6689c085ae165831e934ff763ae46a2a6c172b3f1b60a8ce26f
+Verified candidate flags, hits: 18
+Starting nine batches with deferred CPU verification
+Verified candidate flags, hits: 11
+Verified timed batch 1: 352250 ns
+Verified candidate flags, hits: 10
+Verified timed batch 2: 323869 ns
+Verified candidate flags, hits: 21
+Verified timed batch 3: 322019 ns
+Verified candidate flags, hits: 13
+Verified timed batch 4: 332510 ns
+Verified candidate flags, hits: 20
+Verified timed batch 5: 356840 ns
+Verified candidate flags, hits: 17
+Verified timed batch 6: 328209 ns
+Verified candidate flags, hits: 24
+Verified timed batch 7: 324499 ns
+Verified candidate flags, hits: 11
+Verified timed batch 8: 327069 ns
+Verified candidate flags, hits: 10
+Verified timed batch 9: 318989 ns
+Submit to fence, excluding warmup: 589824 hashes in 2986254 ns
+MH/s: median 200.37, peak 205.45, aggregate 197.51
+Flag bytes copied: 73728
+Burst power: 1041820 ns (14.3%)
+Burst temperatures: 2749279 ns (37.6%)
+Burst buffer prep: 26682 ns (0.4%)
+Burst fence reset: 37261 ns (0.5%)
+Burst flag copies: 434283 ns (5.9%)
+Burst submit to fence: 2986254 ns (40.9%)
+Burst other: 33101 ns (0.5%)
+Burst wall time including monitoring and copies: 7308680 ns, 80.70 MH/s
+Sampled GPU power1_average peak (W): 23.0
+Throttle status unavailable. Short dispatch test only.
+Sampled maxima (C) {'amdgpu_mem': 58.0, 'amdgpu_edge': 56.0, 'amdgpu_junction': 59.0, 'k10temp_Tccd1': 61.0, 'k10temp_Tccd2': 33.25, 'k10temp_Tctl': 37.625}
+PASS: 655360/655360 candidate flags verified on AMD Radeon RX 6650 XT (RADV NAVI23)

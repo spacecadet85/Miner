@@ -1,0 +1,2 @@
+Platform #0: Clover
+No matching OpenCL device. Run clinfo -l and check the Radeon runtime.

@@ -1,0 +1,72 @@
+CPU 0
+Placement 0
+nonce 2083236893 assembly  1 workers 0.2998 s 40.03 MH/s
+nonce 2083236893 assembly  1 workers 0.3000 s 40.00 MH/s
+nonce 2083236893 assembly  1 workers 0.2997 s 40.05 MH/s
+
+CPU 6
+Placement 6
+nonce 2083236893 assembly  1 workers 0.3130 s 38.34 MH/s
+nonce 2083236893 assembly  1 workers 0.3164 s 37.93 MH/s
+nonce 2083236893 assembly  1 workers 0.3190 s 37.61 MH/s
+
+CPU 1
+Placement 1
+nonce 2083236893 assembly  1 workers 0.2996 s 40.05 MH/s
+nonce 2083236893 assembly  1 workers 0.2999 s 40.02 MH/s
+nonce 2083236893 assembly  1 workers 0.3003 s 39.96 MH/s
+
+CPU 7
+Placement 7
+nonce 2083236893 assembly  1 workers 0.3112 s 38.56 MH/s
+nonce 2083236893 assembly  1 workers 0.3126 s 38.39 MH/s
+nonce 2083236893 assembly  1 workers 0.3151 s 38.08 MH/s
+
+CPU 2
+Placement 2
+nonce 2083236893 assembly  1 workers 0.3001 s 39.99 MH/s
+nonce 2083236893 assembly  1 workers 0.3009 s 39.88 MH/s
+nonce 2083236893 assembly  1 workers 0.3012 s 39.84 MH/s
+
+CPU 8
+Placement 8
+nonce 2083236893 assembly  1 workers 0.3155 s 38.03 MH/s
+nonce 2083236893 assembly  1 workers 0.3192 s 37.60 MH/s
+nonce 2083236893 assembly  1 workers 0.3198 s 37.52 MH/s
+
+CPU 3
+Placement 3
+nonce 2083236893 assembly  1 workers 0.3005 s 39.93 MH/s
+nonce 2083236893 assembly  1 workers 0.3031 s 39.59 MH/s
+nonce 2083236893 assembly  1 workers 0.3010 s 39.87 MH/s
+
+CPU 9
+Placement 9
+nonce 2083236893 assembly  1 workers 0.3094 s 38.79 MH/s
+nonce 2083236893 assembly  1 workers 0.3107 s 38.62 MH/s
+nonce 2083236893 assembly  1 workers 0.3104 s 38.66 MH/s
+
+CPU 4
+Placement 4
+nonce 2083236893 assembly  1 workers 0.3079 s 38.98 MH/s
+nonce 2083236893 assembly  1 workers 0.3023 s 39.70 MH/s
+nonce 2083236893 assembly  1 workers 0.3027 s 39.65 MH/s
+
+CPU 10
+Placement 10
+nonce 2083236893 assembly  1 workers 0.3164 s 37.93 MH/s
+nonce 2083236893 assembly  1 workers 0.3173 s 37.82 MH/s
+nonce 2083236893 assembly  1 workers 0.3180 s 37.74 MH/s
+
+CPU 5
+Placement 5
+nonce 2083236893 assembly  1 workers 0.3009 s 39.88 MH/s
+nonce 2083236893 assembly  1 workers 0.3017 s 39.78 MH/s
+nonce 2083236893 assembly  1 workers 0.3026 s 39.66 MH/s
+
+CPU 11
+Placement 11
+nonce 2083236893 assembly  1 workers 0.3125 s 38.40 MH/s
+nonce 2083236893 assembly  1 workers 0.3131 s 38.33 MH/s
+nonce 2083236893 assembly  1 workers 0.3138 s 38.24 MH/s
+

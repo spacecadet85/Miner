@@ -1,0 +1,6 @@
+Dec 13 14:16:18 keith-MS-7B86 kernel: [drm:amdgpu_job_timedout [amdgpu]] *ERROR* ring comp_1.1.0 timeout, signaled seq=2, emitted seq=3
+Dec 13 14:16:18 keith-MS-7B86 kernel: [drm:amdgpu_job_timedout [amdgpu]] *ERROR* Process information: process python3 pid 36737 thread python3:cs0 pid 36761
+Dec 13 14:16:18 keith-MS-7B86 kernel: amdgpu 0000:2d:00.0: amdgpu: GPU reset begin!
+Dec 13 14:16:19 keith-MS-7B86 kernel: amdgpu 0000:2d:00.0: amdgpu: GPU reset succeeded, trying to resume
+Dec 13 14:16:19 keith-MS-7B86 kernel: [drm] VRAM is lost due to GPU reset!
+Dec 13 14:16:19 keith-MS-7B86 kernel: amdgpu 0000:2d:00.0: amdgpu: GPU reset(1) succeeded!

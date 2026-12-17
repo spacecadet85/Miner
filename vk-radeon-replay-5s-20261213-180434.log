@@ -1,0 +1,25 @@
+Vulkan device AMD Radeon RX 6650 XT (RADV NAVI23)
+Building scalar reference for three rotating ranges before timing
+Starting 5-second replay, expected hit counts: [274, 247, 264]
+Window 1: 539 batches in 1.000101 s, 565.13 MH/s
+  Dispatch 873.18 MH/s, mean us/batch: submit-fence 1200.9, sensors 583.5, other 71.1
+  Median samples: clock 1636.5 MHz, busy 70.0%, power 51.0 W, junction max 66.0 C
+Window 2: 500 batches in 1.000039 s, 524.27 MH/s
+  Dispatch 885.88 MH/s, mean us/batch: submit-fence 1183.7, sensors 725.2, other 91.3
+  Median samples: clock 1709.5 MHz, busy 70.5%, power 53.0 W, junction max 60.0 C
+Window 3: 500 batches in 1.000030 s, 524.27 MH/s
+  Dispatch 879.93 MH/s, mean us/batch: submit-fence 1191.7, sensors 718.3, other 90.1
+  Median samples: clock 1698.5 MHz, busy 71.0%, power 53.0 W, junction max 60.0 C
+Window 4: 500 batches in 1.001072 s, 523.73 MH/s
+  Dispatch 887.03 MH/s, mean us/batch: submit-fence 1182.1, sensors 727.0, other 93.0
+  Median samples: clock 1719.5 MHz, busy 70.5%, power 53.0 W, junction max 60.0 C
+Window 5: 397 batches in 0.999042 s, 416.68 MH/s
+  Dispatch 638.49 MH/s, mean us/batch: submit-fence 1642.3, sensors 782.5, other 91.7
+  Median samples: clock 1093.5 MHz, busy 70.5%, power 40.0 W, junction max 60.0 C
+Replay: 2436 verified batches, 2554331136 attempts in 5000284175 ns
+Replay wall rate including checks and monitoring: 510.84 MH/s
+Dispatch MH/s: median 881.67, peak 1171.16, aggregate 829.87
+Sampled GPU power1_average peak (W): 74.0
+Throttle status unavailable. 5-second replay only.
+Sampled maxima (C) {'amdgpu_mem': 52.0, 'amdgpu_edge': 53.0, 'amdgpu_junction': 66.0, 'k10temp_Tccd1': 60.75, 'k10temp_Tccd2': 60.75, 'k10temp_Tctl': 59.0}
+PASS: 2554331136 replayed candidate decisions verified on AMD Radeon RX 6650 XT (RADV NAVI23)

@@ -1,0 +1,30 @@
+Vulkan device AMD Radeon RX 6650 XT (RADV NAVI23)
+Building scalar reference for three rotating ranges before timing
+Starting 5-second replay, expected hit counts: [274, 247, 264]
+Window 1: 530 batches in 1.000356 s, 555.55 MH/s
+  Dispatch 811.40 MH/s, mean us/batch: submit-fence 1292.3, sensors 523.4, other 71.7
+  Sensor us/batch: power 2.6 (10 readings), temperatures 520.8
+  Median samples: clock 1569.5 MHz, busy 69.0%, power 47.0 W, junction max 61.0 C
+Window 2: 488 batches in 1.000716 s, 511.34 MH/s
+  Dispatch 734.01 MH/s, mean us/batch: submit-fence 1428.6, sensors 551.3, other 70.8
+  Sensor us/batch: power 3.9 (10 readings), temperatures 547.4
+  Median samples: clock 1509.5 MHz, busy 71.0%, power 44.5 W, junction max 64.0 C
+Window 3: 456 batches in 1.001191 s, 477.58 MH/s
+  Dispatch 677.73 MH/s, mean us/batch: submit-fence 1547.2, sensors 578.2, other 70.2
+  Sensor us/batch: power 5.1 (10 readings), temperatures 573.1
+  Median samples: clock 1504.5 MHz, busy 70.0%, power 45.0 W, junction max 56.0 C
+Window 4: 325 batches in 1.000281 s, 340.69 MH/s
+  Dispatch 459.19 MH/s, mean us/batch: submit-fence 2283.5, sensors 701.2, other 93.1
+  Sensor us/batch: power 8.6 (10 readings), temperatures 692.6
+  Median samples: clock 980.0 MHz, busy 72.0%, power 35.0 W, junction max 53.0 C
+Window 5: 374 batches in 0.997714 s, 393.07 MH/s
+  Dispatch 529.40 MH/s, mean us/batch: submit-fence 1980.7, sensors 607.4, other 79.6
+  Sensor us/batch: power 9.2 (10 readings), temperatures 598.1
+  Median samples: clock 994.0 MHz, busy 74.0%, power 35.0 W, junction max 54.0 C
+Replay: 2173 verified batches, 2278555648 attempts in 5000257678 ns
+Replay wall rate including checks and monitoring: 455.69 MH/s
+Dispatch MH/s: median 746.48, peak 1131.47, aggregate 638.16
+Sampled GPU power1_average peak (W): 74.0
+Throttle status unavailable. 5-second replay only.
+Sampled maxima (C) {'amdgpu_mem': 50.0, 'amdgpu_edge': 52.0, 'amdgpu_junction': 64.0, 'k10temp_Tccd1': 46.5, 'k10temp_Tccd2': 59.75, 'k10temp_Tctl': 58.625}
+PASS: 2278555648 replayed candidate decisions verified on AMD Radeon RX 6650 XT (RADV NAVI23)

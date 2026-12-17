@@ -1,0 +1,4 @@
+Vulkan device AMD Radeon RX 6650 XT (RADV NAVI23)
+Submitting one hash for nonce 2083236893
+Verified 2083236893 000000000019d6689c085ae165831e934ff763ae46a2a6c172b3f1b60a8ce26f
+Sampled maxima (C) {'amdgpu_mem': 58.0, 'amdgpu_edge': 56.0, 'amdgpu_junction': 59.0, 'k10temp_Tccd1': 31.25, 'k10temp_Tccd2': 53.75, 'k10temp_Tctl': 32.75}

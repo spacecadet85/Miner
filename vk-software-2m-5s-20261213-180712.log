@@ -1,0 +1,31 @@
+Vulkan device llvmpipe (LLVM 15.0.7, 256 bits)
+2097152 attempts per batch
+Building scalar reference for three rotating ranges before timing
+Starting 5-second replay, expected hit counts: [519, 489, 533]
+Window 1: 6 batches in 1.008280 s, 12.48 MH/s
+  Dispatch 12.55 MH/s, mean us/batch: submit-fence 167124.8, sensors 805.6, other 116.2
+  Sensor us/batch: power 0.5 (0 readings), temperatures 805.1
+  Median samples: clock n/a MHz, busy n/a%, power n/a W, junction max 50.0 C
+Window 2: 8 batches in 1.002820 s, 16.73 MH/s
+  Dispatch 16.81 MH/s, mean us/batch: submit-fence 124792.9, sensors 489.4, other 70.3
+  Sensor us/batch: power 0.3 (0 readings), temperatures 489.1
+  Median samples: clock n/a MHz, busy n/a%, power n/a W, junction max 50.0 C
+Window 3: 8 batches in 1.008104 s, 16.64 MH/s
+  Dispatch 16.72 MH/s, mean us/batch: submit-fence 125394.4, sensors 558.2, other 60.5
+  Sensor us/batch: power 0.3 (0 readings), temperatures 558.0
+  Median samples: clock n/a MHz, busy n/a%, power n/a W, junction max 50.0 C
+Window 4: 8 batches in 1.041035 s, 16.12 MH/s
+  Dispatch 16.20 MH/s, mean us/batch: submit-fence 129440.8, sensors 608.5, other 80.0
+  Sensor us/batch: power 0.4 (0 readings), temperatures 608.1
+  Median samples: clock n/a MHz, busy n/a%, power n/a W, junction max 50.0 C
+Window 5: 8 batches in 1.039108 s, 16.15 MH/s
+  Dispatch 16.25 MH/s, mean us/batch: submit-fence 129018.2, sensors 789.4, other 80.8
+  Sensor us/batch: power 0.3 (0 readings), temperatures 789.1
+  Median samples: clock n/a MHz, busy n/a%, power n/a W, junction max 50.0 C
+Replay: 38 verified batches, 79691776 attempts in 5099346977 ns
+Replay wall rate including checks and monitoring: 15.63 MH/s
+Dispatch MH/s: median 16.69, peak 17.43, aggregate 15.71
+Sampled GPU power1_average peak (W): unavailable
+Throttle status unavailable. 5-second replay only.
+Sampled maxima (C) {'amdgpu_mem': 50.0, 'amdgpu_edge': 48.0, 'amdgpu_junction': 50.0, 'k10temp_Tccd1': 60.25, 'k10temp_Tccd2': 62.75, 'k10temp_Tctl': 61.625}
+PASS: 79691776 replayed candidate decisions verified on llvmpipe (LLVM 15.0.7, 256 bits)

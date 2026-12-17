@@ -1,0 +1,27 @@
+Vulkan device AMD Radeon RX 6650 XT (RADV NAVI23)
+Submitting 1024 group(s) of 64 invocation(s) starting at nonce 2083204125
+Verified 2083236893 000000000019d6689c085ae165831e934ff763ae46a2a6c172b3f1b60a8ce26f
+Submitting 1024 group(s) of 64 invocation(s) starting at nonce 2083269661
+Verified timed batch 1: 2024681 ns
+Submitting 1024 group(s) of 64 invocation(s) starting at nonce 2083335197
+Verified timed batch 2: 1061201 ns
+Submitting 1024 group(s) of 64 invocation(s) starting at nonce 2083400733
+Verified timed batch 3: 1034011 ns
+Submitting 1024 group(s) of 64 invocation(s) starting at nonce 2083466269
+Verified timed batch 4: 1030011 ns
+Submitting 1024 group(s) of 64 invocation(s) starting at nonce 2083531805
+Verified timed batch 5: 1027731 ns
+Submitting 1024 group(s) of 64 invocation(s) starting at nonce 2083597341
+Verified timed batch 6: 1044941 ns
+Submitting 1024 group(s) of 64 invocation(s) starting at nonce 2083662877
+Verified timed batch 7: 1030301 ns
+Submitting 1024 group(s) of 64 invocation(s) starting at nonce 2083728413
+Verified timed batch 8: 1024810 ns
+Submitting 1024 group(s) of 64 invocation(s) starting at nonce 2083793949
+Verified timed batch 9: 1304714 ns
+Submit to fence, excluding warmup: 589824 hashes in 10582401 ns
+MH/s: median 63.38, peak 63.95, aggregate 55.74
+Sampled GPU power1_average peak (W): 22.0
+Throttle status unavailable. Short dispatch test only.
+Sampled maxima (C) {'amdgpu_mem': 56.0, 'amdgpu_edge': 55.0, 'amdgpu_junction': 58.0, 'k10temp_Tccd1': 60.25, 'k10temp_Tccd2': 34.25, 'k10temp_Tctl': 51.875}
+PASS: 655360/655360 hashes verified on AMD Radeon RX 6650 XT (RADV NAVI23)

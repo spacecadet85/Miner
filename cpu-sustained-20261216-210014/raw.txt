@@ -1,0 +1,100 @@
+Placement automatic
+nonce 2083236893 assembly 24 workers 0.4907 s 489.13 MH/s
+nonce 2083236893 assembly 24 workers 0.5258 s 456.42 MH/s
+nonce 2083236893 assembly 24 workers 0.5101 s 470.49 MH/s
+
+Placement automatic
+nonce 2083236893 assembly 24 workers 0.4989 s 481.08 MH/s
+nonce 2083236893 assembly 24 workers 0.4971 s 482.85 MH/s
+nonce 2083236893 assembly 24 workers 0.5559 s 431.77 MH/s
+
+Placement automatic
+nonce 2083236893 assembly 24 workers 0.5035 s 476.65 MH/s
+nonce 2083236893 assembly 24 workers 0.4991 s 480.85 MH/s
+nonce 2083236893 assembly 24 workers 0.4983 s 481.68 MH/s
+
+Placement automatic
+nonce 2083236893 assembly 24 workers 0.5062 s 474.15 MH/s
+nonce 2083236893 assembly 24 workers 0.5178 s 463.54 MH/s
+nonce 2083236893 assembly 24 workers 0.5016 s 478.50 MH/s
+
+Placement automatic
+nonce 2083236893 assembly 24 workers 0.5183 s 463.01 MH/s
+nonce 2083236893 assembly 24 workers 0.5200 s 461.53 MH/s
+nonce 2083236893 assembly 24 workers 0.5132 s 467.63 MH/s
+
+Placement automatic
+nonce 2083236893 assembly 24 workers 0.5019 s 478.18 MH/s
+nonce 2083236893 assembly 24 workers 0.5069 s 473.48 MH/s
+nonce 2083236893 assembly 24 workers 0.5090 s 471.52 MH/s
+
+Placement automatic
+nonce 2083236893 assembly 24 workers 0.5142 s 466.79 MH/s
+nonce 2083236893 assembly 24 workers 0.5057 s 474.57 MH/s
+nonce 2083236893 assembly 24 workers 0.5072 s 473.23 MH/s
+
+Placement automatic
+nonce 2083236893 assembly 24 workers 0.5131 s 467.75 MH/s
+nonce 2083236893 assembly 24 workers 0.5193 s 462.20 MH/s
+nonce 2083236893 assembly 24 workers 0.5006 s 479.47 MH/s
+
+Placement automatic
+nonce 2083236893 assembly 24 workers 0.5008 s 479.23 MH/s
+nonce 2083236893 assembly 24 workers 0.5117 s 469.05 MH/s
+nonce 2083236893 assembly 24 workers 0.5031 s 477.00 MH/s
+
+Placement automatic
+nonce 2083236893 assembly 24 workers 0.5102 s 470.44 MH/s
+nonce 2083236893 assembly 24 workers 0.5116 s 469.12 MH/s
+nonce 2083236893 assembly 24 workers 0.5164 s 464.74 MH/s
+
+Placement automatic
+nonce 2083236893 assembly 24 workers 0.5119 s 468.88 MH/s
+nonce 2083236893 assembly 24 workers 0.5019 s 478.16 MH/s
+nonce 2083236893 assembly 24 workers 0.5011 s 478.91 MH/s
+
+Placement automatic
+nonce 2083236893 assembly 24 workers 0.5062 s 474.11 MH/s
+nonce 2083236893 assembly 24 workers 0.5105 s 470.17 MH/s
+nonce 2083236893 assembly 24 workers 0.5052 s 475.08 MH/s
+
+Placement automatic
+nonce 2083236893 assembly 24 workers 0.5149 s 466.12 MH/s
+nonce 2083236893 assembly 24 workers 0.5180 s 463.33 MH/s
+nonce 2083236893 assembly 24 workers 0.5194 s 462.09 MH/s
+
+Placement automatic
+nonce 2083236893 assembly 24 workers 0.5014 s 478.62 MH/s
+nonce 2083236893 assembly 24 workers 0.5109 s 469.74 MH/s
+nonce 2083236893 assembly 24 workers 0.5083 s 472.14 MH/s
+
+Placement automatic
+nonce 2083236893 assembly 24 workers 0.5039 s 476.29 MH/s
+nonce 2083236893 assembly 24 workers 0.5013 s 478.74 MH/s
+nonce 2083236893 assembly 24 workers 0.5077 s 472.71 MH/s
+
+Placement automatic
+nonce 2083236893 assembly 24 workers 0.5269 s 455.48 MH/s
+nonce 2083236893 assembly 24 workers 0.5129 s 467.92 MH/s
+nonce 2083236893 assembly 24 workers 0.5041 s 476.05 MH/s
+
+Placement automatic
+nonce 2083236893 assembly 24 workers 0.5061 s 474.19 MH/s
+nonce 2083236893 assembly 24 workers 0.5155 s 465.54 MH/s
+nonce 2083236893 assembly 24 workers 0.5150 s 466.03 MH/s
+
+Placement automatic
+nonce 2083236893 assembly 24 workers 0.5077 s 472.73 MH/s
+nonce 2083236893 assembly 24 workers 0.5095 s 471.09 MH/s
+nonce 2083236893 assembly 24 workers 0.5195 s 461.99 MH/s
+
+Placement automatic
+nonce 2083236893 assembly 24 workers 0.5049 s 475.34 MH/s
+nonce 2083236893 assembly 24 workers 0.5092 s 471.33 MH/s
+nonce 2083236893 assembly 24 workers 0.5063 s 474.00 MH/s
+
+Placement automatic
+nonce 2083236893 assembly 24 workers 0.5281 s 454.47 MH/s
+nonce 2083236893 assembly 24 workers 0.5071 s 473.29 MH/s
+nonce 2083236893 assembly 24 workers 0.5114 s 469.27 MH/s
+

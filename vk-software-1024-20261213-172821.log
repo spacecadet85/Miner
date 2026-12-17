@@ -1,0 +1,5 @@
+Vulkan device llvmpipe (LLVM 15.0.7, 256 bits)
+Submitting 16 group(s) of 64 invocation(s) starting at nonce 2083236381
+Verified 2083236893 000000000019d6689c085ae165831e934ff763ae46a2a6c172b3f1b60a8ce26f
+Sampled maxima (C) {'amdgpu_mem': 50.0, 'amdgpu_edge': 49.0, 'amdgpu_junction': 52.0, 'k10temp_Tccd1': 54.75, 'k10temp_Tccd2': 48.5, 'k10temp_Tctl': 39.125}
+PASS: 1024/1024 hashes verified on llvmpipe (LLVM 15.0.7, 256 bits)

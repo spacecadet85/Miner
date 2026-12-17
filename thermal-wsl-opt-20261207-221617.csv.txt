@@ -1,0 +1,4 @@
+Batch 1 Placement automatic
+Batch 1 nonce 2083236893 2-way 12 workers 0.7715 s 311.06 MH/s
+Batch 1 nonce 2083236893 2-way 12 workers 0.8528 s 281.44 MH/s
+Batch 1 nonce 2083236893 2-way 12 workers 0.7887 s 304.29 MH/s

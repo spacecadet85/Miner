@@ -1,0 +1,15 @@
+Vulkan device AMD Radeon RX 6650 XT (RADV NAVI23)
+Building scalar reference for three rotating ranges before timing
+Starting 5-second replay, expected hit counts: [274, 247, 264]
+Window 1: 656 batches in 1.001274 s, 686.99 MH/s
+Window 2: 653 batches in 0.998910 s, 685.47 MH/s
+Window 3: 559 batches in 1.001176 s, 585.47 MH/s
+Window 4: 334 batches in 0.999016 s, 350.57 MH/s
+Window 5: 336 batches in 1.001950 s, 351.64 MH/s
+Replay: 2538 verified batches, 2661285888 attempts in 5002325444 ns
+Replay wall rate including checks and monitoring: 532.01 MH/s
+Dispatch MH/s: median 977.16, peak 1238.50, aggregate 787.61
+Sampled GPU power1_average peak (W): 91.0
+Throttle status unavailable. 5-second replay only.
+Sampled maxima (C) {'amdgpu_mem': 50.0, 'amdgpu_edge': 53.0, 'amdgpu_junction': 68.0, 'k10temp_Tccd1': 64.5, 'k10temp_Tccd2': 46.5, 'k10temp_Tctl': 62.5}
+PASS: 2661285888 replayed candidate decisions verified on AMD Radeon RX 6650 XT (RADV NAVI23)

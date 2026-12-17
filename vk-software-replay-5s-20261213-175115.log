@@ -1,0 +1,15 @@
+Vulkan device llvmpipe (LLVM 15.0.7, 256 bits)
+Building scalar reference for three rotating ranges before timing
+Starting 5-second replay, expected hit counts: [274, 247, 264]
+Window 1: 12 batches in 1.014243 s, 12.41 MH/s
+Window 2: 17 batches in 1.037578 s, 17.18 MH/s
+Window 3: 16 batches in 0.977234 s, 17.17 MH/s
+Window 4: 17 batches in 1.022025 s, 17.44 MH/s
+Window 5: 16 batches in 0.960888 s, 17.46 MH/s
+Replay: 78 verified batches, 81788928 attempts in 5011967738 ns
+Replay wall rate including checks and monitoring: 16.32 MH/s
+Dispatch MH/s: median 17.60, peak 17.86, aggregate 16.51
+Sampled GPU power1_average peak (W): unavailable
+Throttle status unavailable. 5-second replay only.
+Sampled maxima (C) {'amdgpu_mem': 50.0, 'amdgpu_edge': 48.0, 'amdgpu_junction': 50.0, 'k10temp_Tccd1': 58.25, 'k10temp_Tccd2': 63.0, 'k10temp_Tctl': 61.25}
+PASS: 81788928 replayed candidate decisions verified on llvmpipe (LLVM 15.0.7, 256 bits)
